@@ -1,0 +1,11 @@
+.claude
+AGENTS.md
+build/
+*.pyc
+CLAUDE.md
+dist/
+.Python
+__pycache__/
+.venv/
+*.egg-info/
+data/queue.json
