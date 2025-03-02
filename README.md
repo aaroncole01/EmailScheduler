@@ -33,3 +33,7 @@ emailscheduler run --now
 - No external deps for the first cut (use stdlib `smtplib`, `email`)
 - Storage file: `data/queue.json`
 
+## CLI usage (work-in-progress)
+- `emailscheduler add --to ... --subject ... --body ... --at "YYYY-MM-DD HH:MM"`
+- `emailscheduler list`
+- `emailscheduler run`
