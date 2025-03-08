@@ -12,7 +12,12 @@ class QueueStorage:
             self.path.write_text("[]", encoding="utf-8")
 
     def load_all(self) -> List[ScheduledEmail]:
-        raw = json.loads(self.path.read_text(encoding="utf-8"))
+        text = self.path.read_text(encoding="utf-8").strip() or "[]"
+        try:
+            raw = json.loads(text)
+        except json.JSONDecodeError:
+            # Guard against accidental file corruption; start fresh.
+            raw = []
         items = [ScheduledEmail(**obj) for obj in raw]
         return items
 
