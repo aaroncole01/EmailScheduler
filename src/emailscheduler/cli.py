@@ -18,7 +18,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_list = sub.add_parser("list", help="List queued emails")
 
     p_run = sub.add_parser("run", help="Dispatch due emails")
-    p_run.add_argument("--now", action="store_true", help="Use current time")
+    p_run.add_argument("--now", action="store_true", help="Use current time (placeholder)")
 
     return p
 
