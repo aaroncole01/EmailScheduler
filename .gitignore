@@ -9,3 +9,5 @@ __pycache__/
 .venv/
 *.egg-info/
 data/queue.json
+.DS_Store
+*.log
